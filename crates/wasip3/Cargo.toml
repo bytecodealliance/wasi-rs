@@ -19,6 +19,9 @@ default = ["std", "bitflags"]
 std = []
 bitflags = ["wit-bindgen/bitflags"]
 async-spawn = ["wit-bindgen/async-spawn"]
+# Allow a Rust task in one component model task to wake a task in another,
+# for example when concurrent calls to async exports share state.
+inter-task-wakeup = ["wit-bindgen/inter-task-wakeup"]
 http-compat = [
     "dep:bytes",
     "dep:http-body",
