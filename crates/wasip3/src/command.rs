@@ -22,7 +22,7 @@
 //   * with "wasi:random/insecure-seed@0.3.2" = "crate::random::insecure_seed"
 //   * with "wasi:sockets/types@0.3.2" = "crate::sockets::types"
 //   * with "wasi:sockets/ip-name-lookup@0.3.2" = "crate::sockets::ip_name_lookup"
-//   * type_section_suffix: "rust-wasip3-0.11.0+wasi-0.3.2-from-crates-io-command-world"
+//   * type_section_suffix: "rust-wasip3-0.12.0+wasi-0.3.2-from-crates-io-command-world"
 //   * default-bindings-module: "$crate"
 //   * export-macro-name: _export_command
 //   * pub-export-macro
@@ -178,7 +178,7 @@ macro_rules! __export_command_impl {
         exports::wasi::cli::run::__export_wasi_cli_run_0_3_2_cabi!($ty with_types_in
         $($path_to_types_root)*:: exports::wasi::cli::run); const _ : () = {
         #[rustfmt::skip] #[cfg_attr(target_family = "wasm", unsafe (link_section =
-        "component-type:wit-bindgen:0.64.0:wasi:cli@0.3.2:command:imports and exportsrust-wasip3-0.11.0+wasi-0.3.2-from-crates-io-command-world"))]
+        "component-type:wit-bindgen:0.64.0:wasi:cli@0.3.2:command:imports and exportsrust-wasip3-0.12.0+wasi-0.3.2-from-crates-io-command-world"))]
         #[doc(hidden)] #[allow(clippy::octal_escapes)] pub static
         __WIT_BINDGEN_COMPONENT_TYPE : [u8; 7934] = *
         b"\
@@ -340,7 +340,7 @@ B\x05\x01p}\x01@\x01\x07max-lenw\0\0\x04\0\x19get-insecure-random-bytes\x01\x01\
 3.2\x04\0\x0b\x0d\x01\0\x07command\x03\0\0\0G\x09producers\x01\x0cprocessed-by\x02\
 \x0dwit-component\x070.264.0\x10wit-bindgen-rust\x060.64.0";
         #[cfg(not(target_family = "wasm"))] const _ : () = { #[unsafe (export_name =
-        "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fcommandrust_wasip3_0X2E11X2E0X2Bwasi_0X2E3X2E2_from_crates_io_command_world")]
+        "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fcommandrust_wasip3_0X2E12X2E0X2Bwasi_0X2E3X2E2_from_crates_io_command_world")]
         unsafe extern "C" fn __wit_bindgen_world(len : * mut usize) -> * const u8 { if !
         len.is_null() { unsafe { * len = __WIT_BINDGEN_COMPONENT_TYPE.len(); } }
         __WIT_BINDGEN_COMPONENT_TYPE.as_ptr() } }; };
@@ -352,7 +352,7 @@ pub use __export_command_impl as _export_command;
 #[cfg_attr(
     target_family = "wasm",
     unsafe(
-        link_section = "component-type:wit-bindgen:0.64.0:wasi:cli@0.3.2:command-with-all-of-its-exports-removed:encoded worldrust-wasip3-0.11.0+wasi-0.3.2-from-crates-io-command-world"
+        link_section = "component-type:wit-bindgen:0.64.0:wasi:cli@0.3.2:command-with-all-of-its-exports-removed:encoded worldrust-wasip3-0.12.0+wasi-0.3.2-from-crates-io-command-world"
     )
 )]
 #[doc(hidden)]
@@ -518,7 +518,7 @@ wit-bindgen-rust\x060.64.0";
 #[cfg(not(target_family = "wasm"))]
 const _: () = {
     #[unsafe(
-        export_name = "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fcommand_with_all_of_its_exports_removedrust_wasip3_0X2E11X2E0X2Bwasi_0X2E3X2E2_from_crates_io_command_world"
+        export_name = "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fcommand_with_all_of_its_exports_removedrust_wasip3_0X2E12X2E0X2Bwasi_0X2E3X2E2_from_crates_io_command_world"
     )]
     unsafe extern "C" fn __wit_bindgen_world(len: *mut usize) -> *const u8 {
         if !len.is_null() {
