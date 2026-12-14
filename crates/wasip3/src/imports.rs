@@ -13984,7 +13984,7 @@ it-component\x070.264.0\x10wit-bindgen-rust\x060.64.0";
 #[cfg(not(target_family = "wasm"))]
 const _: () = {
     #[unsafe(
-        export_name = "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fimportsrust_wasip3_0X2E11X2E0X2Bwasi_0X2E3X2E2_from_crates_io"
+        export_name = "__wit_bindgen_world_wasiX3AcliX400X2E3X2E2X2Fimportsrust_wasip3_0X2E12X2E0X2Bwasi_0X2E3X2E2_from_crates_io"
     )]
     unsafe extern "C" fn __wit_bindgen_world(len: *mut usize) -> *const u8 {
         if !len.is_null() {

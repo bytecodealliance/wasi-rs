@@ -7177,7 +7177,7 @@ nse\x03\0\x02\x02\x03\x02\x01\x0a\x04\0\x0aerror-code\x03\0\x04\x01i\x01\x01i\x0
 \x01\0\x07service\x03\0\0\0G\x09producers\x01\x0cprocessed-by\x02\x0dwit-compone\
 nt\x070.264.0\x10wit-bindgen-rust\x060.64.0";
         #[cfg(not(target_family = "wasm"))] const _ : () = { #[unsafe (export_name =
-        "__wit_bindgen_world_wasiX3AhttpX400X2E3X2E2X2Fservicerust_wasip3_0X2E11X2E0X2Bwasi_0X2E3X2E2_from_crates_io_service_world")]
+        "__wit_bindgen_world_wasiX3AhttpX400X2E3X2E2X2Fservicerust_wasip3_0X2E12X2E0X2Bwasi_0X2E3X2E2_from_crates_io_service_world")]
         unsafe extern "C" fn __wit_bindgen_world(len : * mut usize) -> * const u8 { if !
         len.is_null() { unsafe { * len = __WIT_BINDGEN_COMPONENT_TYPE.len(); } }
         __WIT_BINDGEN_COMPONENT_TYPE.as_ptr() } }; };
@@ -7296,7 +7296,7 @@ e-with-all-of-its-exports-removed\x03\0\0\0G\x09producers\x01\x0cprocessed-by\x0
 #[cfg(not(target_family = "wasm"))]
 const _: () = {
     #[unsafe(
-        export_name = "__wit_bindgen_world_wasiX3AhttpX400X2E3X2E2X2Fservice_with_all_of_its_exports_removedrust_wasip3_0X2E11X2E0X2Bwasi_0X2E3X2E2_from_crates_io_service_world"
+        export_name = "__wit_bindgen_world_wasiX3AhttpX400X2E3X2E2X2Fservice_with_all_of_its_exports_removedrust_wasip3_0X2E12X2E0X2Bwasi_0X2E3X2E2_from_crates_io_service_world"
     )]
     unsafe extern "C" fn __wit_bindgen_world(len: *mut usize) -> *const u8 {
         if !len.is_null() {
